@@ -4,6 +4,12 @@ A SQL Server portfolio project that prepares ERP and CRM CSV data for analysis u
 
 **Tools:** Microsoft SQL Server, T-SQL, SQL Server Management Studio, Git.
 
+## Architecture
+
+![Data warehouse architecture](docs/images/medallion-architecture.jpg)
+
+Sources (ERP and CRM CSV files) flow through the Bronze, Silver, and Gold layers. The Gold views serve BI & reporting, ad-hoc SQL queries, and machine learning.
+
 ## What is included
 
 - **Bronze:** source-shaped tables and a stored procedure for CSV ingestion.
@@ -36,7 +42,7 @@ scripts/
 tests/
   quality_checks_silver.sql
   quality_checks_gold.sql
-docs/              # Placeholder only; no data catalog is supplied yet
+docs/              # images/medallion-architecture.jpg; no data catalog is supplied yet
 README.md
 LICENSE
 ```
